@@ -125,9 +125,9 @@ The project is deployed using PythonAnywhere Free Plan.
 
 ## 👨‍🎓 Author
 
-Ganesh  
+Ganesh Palla 
 B.Tech Student  
-Machine Learning Internship Project  
+Machine Learning  Project  
 
 ---
 
